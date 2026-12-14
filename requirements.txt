@@ -1,0 +1,28 @@
+# Multi-agent research project
+
+# Agent orchestration
+langgraph
+
+# LangChain and LCEL / Runnables
+langchain
+langchain-core
+
+# LLM (Groq agents)
+groq
+langchain-groq
+
+# Web search (Tavily agent)
+tavily-python
+langchain-tavily
+
+# Web scraping (BeautifulSoup agent)
+beautifulsoup4
+requests
+lxml
+
+# Data validation and API keys
+pydantic
+python-dotenv
+
+rich
+streamlit
